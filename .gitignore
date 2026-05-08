@@ -1,0 +1,19 @@
+# Raster datasets
+*.tif
+*.tiff
+
+# Large GIS files
+*.shp
+*.dbf
+*.shx
+*.cpg
+*.prj
+
+# Optional
+data/
+*.tif
+*.shp
+*.dbf
+*.tif
+*.shp
+*.dbf
